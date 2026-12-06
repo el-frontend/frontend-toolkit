@@ -2,6 +2,10 @@
 
 **Frontend-toolkit** is a command-line tool designed to simplify the creation and configuration of frontend applications. With an interactive interface, it allows developers to select the framework, libraries, and UI tools that best fit their needs, streamlining the process of initializing new projects.
 
+## Project status
+
+This is an interactive TypeScript CLI project. The feature list and roadmap below describe its scope; not every roadmap item is implemented. Run from source for development. Registry availability and compatibility with newer Node.js versions have not been verified here.
+
 ## Features
 
 - **Framework Selection**: Choose from popular options like ReactJS, NextJS, VueJS, Astro, Nuxt, and Angular.
@@ -11,23 +15,27 @@
 - **Automated Dependency Installation**: Generate and execute automatic installation commands for selected dependencies.
 - **Easy Customization**: Configure additional options based on the chosen framework and libraries, adapting to your project's specific needs.
 
-### Installation
+## Run from source
 
-To install **frontend-toolkit**, run:
+The package declares Node.js 18 or newer. Prefer a supported Node.js release, and verify compatibility with the lockfile.
 
-```bash
-npm install -g frontend-toolkit
+```sh
+git clone https://github.com/el-frontend/frontend-toolkit.git
+cd frontend-toolkit
+npm ci
+npm run dev
 ```
 
-### Usage
+Follow the interactive prompts. The package declares `frontend-cli` as its executable (not `frontend-toolkit`).
 
-Start the interactive assistant with:
+## Development checks
 
-```bash
-frontend-toolkit
+```sh
+npm run build
+npm run lint
 ```
 
-Follow the prompts to set up your new frontend project quickly and efficiently.
+The package does not currently declare a test script. Automated tests remain a roadmap item.
 
 ## Tasks
 
